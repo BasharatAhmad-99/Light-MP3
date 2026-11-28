@@ -1,0 +1,10 @@
+^D:\LIGHTMP3\BUILD\CMAKEFILES\7640A16EC471BC9763CD1A27AF74499A\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/LightMP3 -BD:/LightMP3/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/LightMP3/build/MiniMp3Player.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
